@@ -9,5 +9,5 @@ HTML5, CSS3, jQuery, JavaScript
    마이닷홈에서 로그인정보 확인   웹서버/FTP정보 확인: 호스트 112.175.184.93 , 아이디, 비번 기억하기  
 
 3. FTP프로그램
-   filezilla-project.org > download후 설치
+   http://www.filezilla-project.org > download FileZilla Client 다운받은 후 설치
    닷홈 무료 계정을 입력후 FTP접속
