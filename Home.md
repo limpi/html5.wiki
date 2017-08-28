@@ -10,4 +10,4 @@ HTML5, CSS3, jQuery, JavaScript
 
 3. FTP프로그램
    http://www.filezilla-project.org > download FileZilla Client 다운받은 후 설치
-   닷홈 무료 계정을 입력후 FTP접속
+   닷홈 무료 계정을 입력후 FTP접속 (※ 포트는 공란)
