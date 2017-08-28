@@ -1,4 +1,5 @@
-HTML5, CSS3, jQuery, JavaScript 
+HTML5 활용 수업교재
+HTML5+CSS3 웹표준의 정석 (저자:고경희, 출판사:이지스 퍼블리싱)
 
 1. 비주얼 스튜디오 코드 - 웹 개발 에디터
    https://www.visualstudio.com > Visual Studio Code [Windows용 Code 다운로드)
